@@ -10,8 +10,21 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 4. Print the results.
 
 ## 🧾 Program
-Add code here
+
+```python
+x = ('p', 'y', 't', 'h', 'o', 'n', 8, 10)
+
+print("'n' in tuple:", 'n' in x)
+print("8 in tuple:", 8 in x)
+```
 
 ## Output
+
+```
+'n' in tuple: True
+8 in tuple: True
+```
+
+![Question-5 Output](Screenshots/Question-5.png)
 
 ## Result
