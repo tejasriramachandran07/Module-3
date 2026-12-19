@@ -12,19 +12,15 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 ## 🧾 Program
 
 ```python
-x = ('p', 'y', 't', 'h', 'o', 'n', 8, 10)
-
+x = ('p', 'y', 't', 'h', 'o', 'n', 8, 12)
 print("'n' in tuple:", 'n' in x)
 print("8 in tuple:", 8 in x)
 ```
 
 ## Output
 
-```
-'n' in tuple: True
-8 in tuple: True
-```
-
-![Question-5 Output](Screenshots/Question-5.png)
+![Question-5 Output](screenshots/Question-5.png)
 
 ## Result
+
+Thus the Python program was executed successfully and the output was verified.

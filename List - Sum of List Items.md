@@ -18,10 +18,8 @@ print("Sum of list items:", total)
 
 ## Output
 
-```
-Sum of list items: 150
-```
-
-![Question-1 Output](Screenshots/Question-1.png)
+![Question-1 Output](screenshots/Question-1.png)
 
 ## Result
+
+Thus the Python program was executed successfully and the output was verified.

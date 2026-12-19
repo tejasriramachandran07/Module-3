@@ -18,7 +18,7 @@ To write a Python program that accepts a string and removes the character at a s
 
 ```python
 def remove(s):
-    n = int(input("Enter the index to remove: "))
+    n = int(input("Enter index to remove: "))
     a = ""
     for i in range(len(s)):
         if i != n:
@@ -29,14 +29,12 @@ text = input("Enter a string: ")
 print("Modified string:", remove(text))
 ```
 
+Add Code Here
+
 ## Output
 
-```
-Enter a string: Python
-Enter the index to remove: 2
-Modified string: Pyhon
-```
-
-![Question-3 Output](Screenshots/Question-3.png)
+![Question-3 Output](screenshots/Question-3.png)
 
 ## Result
+
+Thus the Python program was executed successfully and the output was verified.

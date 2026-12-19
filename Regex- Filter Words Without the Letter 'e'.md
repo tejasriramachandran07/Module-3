@@ -20,7 +20,6 @@ import re
 
 l1 = []
 items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
-
 for i in items:
     if not re.search(r"e", i):
         l1.append(i)
@@ -30,10 +29,8 @@ print("Words without 'e':", l1)
 
 ## Output
 
-```
-Words without 'e': ['goal', 'sit']
-```
-
-![Question-2 Output](Screenshots/Question-2.png)
+![Question-2 Output](screenshots/Question-2.png)
 
 ## Result
+
+Thus the Python program was executed successfully and the output was verified.

@@ -16,7 +16,6 @@ To write a Python program to check whether the string `"google"` is a **palindro
 ```python
 s = "google"
 rev = s[::-1]
-
 if s == rev:
     print(s, "is a palindrome")
 else:
@@ -25,10 +24,8 @@ else:
 
 ## Output
 
-```
-google is not a palindrome
-```
-
-![Question-4 Output](Screenshots/Question-4.png)
+![Question-4 Output](screenshots/Question-4.png)
 
 ## Result
+
+Thus the Python program was executed successfully and the output was verified.
